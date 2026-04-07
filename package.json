@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "node": "^25.9.0",
+    "nodemon": "^3.1.14",
+    "uuid": "^13.0.0"
+  },
+  "name": "file-upload-fun",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
